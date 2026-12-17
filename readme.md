@@ -46,11 +46,12 @@
 - **[Cyxapuk Download](https://t.me/CyxapukDownloadBot)** - скачивание видео, фото и музыки с разных платформ
 - **[Cyxapuk Delete](https://t.me/CyxapukDeleteBot)** - просмотр удалённых сообщений
 - **[Переводчик с армянского](https://t.me/BarevAiBot)** - переводчик с армянского на русский и обратно
-- **[Сухарь Хост](https://t.me/CyxapukHostBot)** - управление VPS и заказ серверов через Telegram
-- **[IP Info](https://t.me/CyxapukAnalyzeApp)** - проверка IP-адресов и доменов, информация о DNS, ASN и тп
+- **[Сухарик Tools](https://t.me/CyxapukAnalyzeApp)** - проверка IP-адресов и доменов, информация о DNS, ASN и тп
 
 ### Другие проекты
 - **[MAX → Telegram](https://github.com/romanich237/max_bot)** - пересылка сообщений из MAX в Telegram
+- **[Новостной Джайдест](https://github.com/romanich237/NewsDigestBot)** - агрегатор новостей для парсинга с интернета и обработкой ии для последующей публикации
+- **[Dash TG Bot](https://github.com/romanich237/dash-tg-bot)** - Единая панель управления Telegram-ботами
 
 ## Ссылки
 
